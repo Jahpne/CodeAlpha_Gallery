@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery Website | CodeAlpha</title>
+  <!-- Fallback Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="rootstyles.css">
+  <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="gallery.css">
+ <link rel="stylesheet" href="medias.css">
+ <link rel="stylesheet" href="lightbox.css">
+  
+
+
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>Gallery</h1>
+    </header>
+
+    <!-- Favourites Section -->
+    <div class="favourites">
+      <div class="favourites-title">Favourites</div>
+      <div class="favourite-item" onclick="openGallery('Fav College')">
+        <div class="section-icon"> <img src="assets/1726414234996.jpg" alt="Camera album thumbnail">
+  </div>
+        <div class="app-info">
+          <div class="app-name">Fav College</div>
+          <div class="app-username">@ustins@college</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Sections Container -->
+    <div class="gallery-sections-container">
+      <div class="gallery-sections-title">Albums</div>
+      <!-- Camera Section -->
+      <div class="gallery-section-item" onclick="openGallery('Camera')">
+        <div class="section-icon">
+          <img src="assets/1726414234996.jpg" alt="Camera album thumbnail">
+        </div>
+        <div class="section-info">
+          <div class="section-name">Camera</div>
+          <div class="section-details">13 items • 29MB</div>
+        </div>
+        <div class="arrow">></div>
+      </div>
+      <!-- WhatsApp Section -->
+      <div class="gallery-section-item" onclick="openGallery('Whatsapp')">
+        <div class="section-icon">
+          <img src="assets/1726332898964.jpg" alt="WhatsApp album thumbnail">
+        </div>
+        <div class="section-info">
+          <div class="section-name">WhatsApp</div>
+          <div class="section-details">10 items • 50MB</div>
+        </div>
+        <div class="arrow">></div>
+      </div>
+      <!-- Facebook Section -->
+      <div class="gallery-section-item" onclick="openGallery('Facebook')">
+        <div class="section-icon">
+          <img src="assets/672b12ec25bf3210fc1b9b08f4f345a1.jpg" alt="Facebook album thumbnail">
+        </div>
+        <div class="section-info">
+          <div class="section-name">Facebook</div>
+          <div class="section-details">5 items • 15MB</div>
+        </div>
+        <div class="arrow">></div>
+      </div>
+      <!-- TikTok Section -->
+      <div class="gallery-section-item" onclick="openGallery('Tiktok')">
+        <div class="section-icon">
+          <img src="assets/20251016021135_853262111_1502617192792675207_480_683_80_webp.webp" alt="TikTok album thumbnail">
+        </div>
+        <div class="section-info">
+          <div class="section-name">TikTok</div>
+          <div class="section-details">12 items • 25MB</div>
+        </div>
+        <div class="arrow">></div>
+      </div>
+    </div>
+
+    <!--For Adding new-->
+
+ <input type="file" id="fileInput" class="file-input" accept="image/*" multiple style="display: none;"onclick="openGallery('Photos')">
+            <label for="fileInput" class="file-input-label">
+                + Add Image
+            </label>
+    <!-- Photos Section -->
+    <div class="photos-section" onclick="openGallery('Photos')">
+      <div class="photos-content">
+        <div class="photos-icon">📁</div>
+        <div class="photos-text">Photos</div>
+        <div class="arrow">></div>
+      </div>
+    </div>
+
+    <!-- Gallery View - Hidden by Default -->
+    <div class="gallery-view" id="galleryView">
+      <div class="gallery-header">
+        <button class="back-btn" onclick="closeGallery()"><span><</span> Back</button>
+        <div class="gallery-title" id="galleryTitle">Gallery</div>
+        <div style="width: 80px;"></div><!-- Spacer for alignment -->
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Gallery items to be added -->
+      </div>
+    </div>
+
+    <!-- Lightbox for Full-Size Image Viewing -->
+    <div class="lightbox" id="lightbox">
+      <span class="close-btn" onclick="closeLightbox()">&times;</span>
+      <img id="lightboxImage" src="" alt="Full-size gallery image">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+      <div class="lightbox-actions">
+        
+        <button onclick="copyImageUrl()"><i class="fas fa-copy"></i> Copy URL</button>
+        <button onclick="renameImage()"><i class="fas fa-edit"></i> Rename</button>
+        <button onclick="deleteImage()"><i class="fas fa-trash"></i> Delete</button>
+        
+      </div>
+    </div>
+  </div>
+
+   <script src="script.js">
+   </script> 
+   <script src="constscript.js"></script>
+ 
+</body>
+</html>

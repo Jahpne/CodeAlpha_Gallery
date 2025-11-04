@@ -1,0 +1,41 @@
+   @media (max-width: 768px) {
+      .container {
+        padding: 10px;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      }
+      .section-icon, .photos-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+      }
+      .section-name, .photos-text {
+        font-size: 1.1rem;
+      }
+      .lightbox-actions {
+        flex-wrap: wrap;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+      }
+      .section-icon, .photos-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+        margin-right: 15px;
+      }
+      .section-name, .photos-text {
+        font-size: 1rem;
+      }
+      .section-details {
+        font-size: 0.8rem;
+      }
+      .lightbox-actions button {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+      }
+    } 

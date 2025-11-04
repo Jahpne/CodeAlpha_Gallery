@@ -1,0 +1,127 @@
+ .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+header {
+      text-align: center;
+      margin-bottom: 30px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 32px rgb(13, 5, 5);
+    }
+
+.favourites, .gallery-sections-container, .photos-section {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      margin-bottom: 30px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    }
+
+.favourites-title, .gallery-sections-title {
+      padding-top: 10px;
+      margin-left: 20px;
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+      color: white;
+      font-weight: bolder;
+    }
+
+
+.favourites-title, .gallery-sections-title{
+    color: black;
+  }
+
+.favourite-item, .gallery-section-item, .photos-section {
+      display: flex;
+      align-items: center;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 0 15px 10px 15px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+.favourite-item:hover, .gallery-section-item:hover, .photos-section:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+    }
+
+.app-icon, .section-icon, .photos-icon {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(45deg, #8a2be2, #9370db);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 15px;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+.section-icon img {
+      width: 100%;
+      height: 100%;
+      border-radius: 8px;
+      object-fit: cover;
+      border: none;
+    }
+
+.app-info, .section-info, .photos-text {
+      flex: 1;
+    }
+    
+.photos-text{
+    color: black;
+    font-weight: bolder;
+    font-size: 30px;
+  }
+
+ .app-name, .section-name, .photos-text {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .app-username, .section-details {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .arrow {
+      font-size: 1.5rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+   
+     
+
+    .close-btn {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      color: white;
+      font-size: 40px;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .close-btn:hover {
+      color: #9370db;
+    }
+
+    
+
+    .photos-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+
